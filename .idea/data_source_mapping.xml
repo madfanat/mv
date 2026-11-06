@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/expenses/migrations/20261104203003_create_users.sql" value="5b06584e-a292-4980-8335-0c8d5673012d" />
+    <file url="file://$PROJECT_DIR$/src/expenses/migrations/20261104203636_create_expenses.sql" value="5b06584e-a292-4980-8335-0c8d5673012d" />
+  </component>
+</project>
