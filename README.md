@@ -1,5 +1,7 @@
 # mv
 
+**English** | [Русский](README.ru.md)
+
 > Work in progress
 
 **mv** is a service that visualizes your lifestyle anywhere in the world — just as if you already lived there.
@@ -37,9 +39,10 @@
 
 ```text
 .
-├── docs/   Specifications
-├── ml/     ML models, datasets and inference
-└── src/    Backend microservices
+├── docs/       Specifications
+├── ml/         ML models, datasets and inference
+├── obsidian/   Knowledge base
+└── src/        Microservices
 ```
 
 ## Stack

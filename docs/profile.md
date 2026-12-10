@@ -1,2 +1,3 @@
 # Profile
-s
+
+**English** | [Русский](profile.ru.md)
