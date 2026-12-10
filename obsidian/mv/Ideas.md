@@ -1,0 +1,3 @@
+- replicate bd from expenses for analytics
+- dwh???
+- debezium+kafka чтобы читать не * таблицу а журнал транзакций??
