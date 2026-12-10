@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Categorization.md",
+                "file": "Ideas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Categorization"
+              "title": "Ideas"
             }
           }
         ]
@@ -187,8 +187,8 @@
   },
   "active": "3495da7887fc6af7",
   "lastOpenFiles": [
-    "Structure.md",
     "Categorization.md",
+    "Structure.md",
     "Ideas.md",
     "Recognition.md",
     "Use cases.md",
