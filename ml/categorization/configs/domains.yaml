@@ -1,0 +1,97 @@
+domains:
+  food:
+    base_fields:
+      - product
+      - preparation
+      - form
+    offer_fields:
+      - brand
+      - weight
+      - volume
+    threshold: 0.7
+    base_values:
+      preparation:
+        - свежие
+        - свежемороженые
+        - замороженные
+        - слабосоленые
+        - соленые
+        - копченые
+        - горячего копчения
+        - холодного копчения
+        - вареные
+        - жареные
+        - сушеные
+        - консервированные
+        - маринованные
+        - ультрапастеризованное
+        - пастеризованное
+      form:
+        - цельные
+        - филе
+        - филе-ломтики
+        - нарезка
+        - стейк
+        - фарш
+        - кусочки
+        - молотый
+        - в зернах
+        - порошок
+
+  clothes:
+    base_fields:
+      - product
+      - material
+      - season
+      - gender
+    offer_fields:
+      - brand
+      - size
+    threshold: 0.7
+    base_values:
+      season:
+        - лето
+        - зима
+        - демисезон
+        - всесезон
+      gender:
+        - men
+        - women
+        - unisex
+        - kids
+
+  footwear:
+    base_fields:
+      - product
+      - season
+      - gender
+    offer_fields:
+      - brand
+      - model
+      - size
+    threshold: 0.7
+    base_values:
+      season:
+        - лето
+        - зима
+        - демисезон
+        - утепленные
+        - всесезон
+      gender:
+        - men
+        - women
+        - unisex
+        - kids
+
+  electronics:
+    base_fields:
+      - product
+      - category
+    offer_fields:
+      - brand
+      - model
+    threshold: 0.7
+
+router:
+  threshold: 0.5
+  fallback: other

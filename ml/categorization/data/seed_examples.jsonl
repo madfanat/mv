@@ -1,0 +1,19 @@
+{"text": "Форель радужная слабосолёная филе-ломтики Рыба 200 грамм Магнит", "domain": "food", "brand": "Магнит", "quantity": "200 грамм", "base": {"product": "форель радужная", "preparation": "слабосолёная", "form": "филе-ломтики"}}
+{"text": "Огурцы с цветочком свежие цельные Вкусвилл 500 г", "domain": "food", "brand": "Вкусвилл", "quantity": "500 г", "base": {"product": "огурцы с цветочком", "preparation": "свежие", "form": "цельные"}}
+{"text": "Молоко ультрапастеризованное 3,2% Простоквашино 930 мл", "domain": "food", "brand": "Простоквашино", "quantity": "930 мл", "base": {"product": "молоко", "preparation": "ультрапастеризованное", "form": null}}
+{"text": "Филе куриной грудки охлажденное Петелинка 700г", "domain": "food", "brand": "Петелинка", "quantity": "700г", "base": {"product": "куриная грудка", "preparation": "свежие", "form": "филе"}}
+{"text": "Кофе молотый Lavazza Qualita Oro 250 г", "domain": "food", "brand": "Lavazza", "quantity": "250 г", "base": {"product": "кофе", "preparation": "жареные", "form": "молотый"}}
+{"text": "Сыр Российский нарезка Брест-Литовск 150г", "domain": "food", "brand": "Брест-Литовск", "quantity": "150г", "base": {"product": "сыр российский", "preparation": null, "form": "нарезка"}}
+{"text": "Полупальто шерсть демисезон мужское Grate L INT", "domain": "clothes", "brand": "Grate", "size": "L INT", "base": {"product": "полупальто", "material": "шерсть", "season": "демисезон", "gender": "men"}}
+{"text": "Футболка хлопковая базовая мужская Uniqlo M", "domain": "clothes", "brand": "Uniqlo", "size": "M", "base": {"product": "футболка", "material": "хлопок", "season": "лето", "gender": "men"}}
+{"text": "Куртка зимняя пуховик женская The North Face S INT", "domain": "clothes", "brand": "The North Face", "size": "S INT", "base": {"product": "пуховик", "material": null, "season": "зима", "gender": "women"}}
+{"text": "Джинсы прямые деним мужские Levi's 32/32", "domain": "clothes", "brand": "Levi's", "size": "32/32", "base": {"product": "джинсы", "material": "деним", "season": "всесезон", "gender": "men"}}
+{"text": "Свитер вязаный шерстяной женский Zara XS", "domain": "clothes", "brand": "Zara", "size": "XS", "base": {"product": "свитер", "material": "шерсть", "season": "зима", "gender": "women"}}
+{"text": "Кроссовки утепленные мужские Columbia Firecamp Fleece III 42 RUS", "domain": "footwear", "brand": "Columbia", "model": "Firecamp Fleece III", "size": "42 RUS", "base": {"product": "кроссовки", "season": "утепленные", "gender": "men"}}
+{"text": "Кроссовки беговые летние Nike Pegasus 40 43 EU", "domain": "footwear", "brand": "Nike", "model": "Pegasus 40", "size": "43 EU", "base": {"product": "кроссовки", "season": "лето", "gender": "unisex"}}
+{"text": "Ботинки зимние кожаные женские Ecco 38 RUS", "domain": "footwear", "brand": "Ecco", "size": "38 RUS", "base": {"product": "ботинки", "season": "зима", "gender": "women"}}
+{"text": "Кеды повседневные демисезон Vans Old Skool 41 EUR", "domain": "footwear", "brand": "Vans", "model": "Old Skool", "size": "41 EUR", "base": {"product": "кеды", "season": "демисезон", "gender": "unisex"}}
+{"text": "Смартфон Apple iPhone 15 Pro 256GB Титан", "domain": "electronics", "brand": "Apple", "model": "iPhone 15 Pro", "base": {"product": "смартфон", "category": "телефоны"}}
+{"text": "Ноутбук Apple MacBook Air 13 M3 16GB 512GB", "domain": "electronics", "brand": "Apple", "model": "MacBook Air 13 M3", "base": {"product": "ноутбук", "category": "компьютеры"}}
+{"text": "Наушники беспроводные Sony WH-1000XM5 черные", "domain": "electronics", "brand": "Sony", "model": "WH-1000XM5", "base": {"product": "наушники беспроводные", "category": "аудио"}}
+{"text": "Монитор игровой LG UltraGear 27 IPS 144Hz", "domain": "electronics", "brand": "LG", "model": "UltraGear 27", "base": {"product": "монитор", "category": "компьютеры"}}
