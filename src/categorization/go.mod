@@ -1,3 +1,3 @@
 module github.com/madfanat/mv/src/categorization
 
-go 1.27.3
+go 1.27.4
